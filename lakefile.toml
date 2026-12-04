@@ -1,0 +1,9 @@
+name = "finite-proofs"
+version = "0.1.0"
+defaultTargets = ["FiniteProofs"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "FiniteProofs"

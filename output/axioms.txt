@@ -1,0 +1,10 @@
+'FiniteProofs.N.add_zero' does not depend on any axioms
+'FiniteProofs.N.zero_add' does not depend on any axioms
+'FiniteProofs.prime_factorisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteProofs.length_merge' depends on axioms: [propext, Quot.sound]
+'FiniteProofs.ack_gt' depends on axioms: [propext, Quot.sound]
+'FiniteProofs.ack_gt'' depends on axioms: [propext, Quot.sound]
+'FiniteProofs.Strm.coinduction' depends on axioms: [Quot.sound]
+'FiniteProofs.Strm.map_ones' depends on axioms: [propext, Quot.sound]
+'FiniteProofs.Strm.alt_eq_f' depends on axioms: [propext, Quot.sound]
+'FiniteProofs.Strm.Bisim.eq' depends on axioms: [propext, Classical.choice, Quot.sound]

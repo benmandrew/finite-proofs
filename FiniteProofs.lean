@@ -1,0 +1,6 @@
+import FiniteProofs.Generalisation
+import FiniteProofs.Induction
+import FiniteProofs.StrongInduction
+import FiniteProofs.Measure
+import FiniteProofs.FunctionalInduction
+import FiniteProofs.Coinduction
