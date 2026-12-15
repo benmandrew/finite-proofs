@@ -1,7 +1,4 @@
-# Lean proofs for "Finite Proofs of Infinite Theorems".
-#
-# `make` type-checks every file and writes output/axioms.txt, the axioms each
-# main theorem depends on. Commit output/ after a run.
+# `make` type-checks every file and writes output/axioms.txt. Commit output/.
 
 .PHONY: all build clean
 
